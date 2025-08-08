@@ -1,0 +1,39 @@
+/* .header{
+ background-color: navy;
+ margin: 0px;
+ padding: 10px;
+ color: white;
+
+
+} */
+.navbar-brand{
+    color: white;
+   
+}
+#navbar{
+    background-color: navy;
+    padding: 20px;
+}
+ #bodyoffcanvas{
+    background-color: black;
+ }
+ #col1{
+    text-align: center;
+ }
+ #col2{
+    text-align: center;
+    
+ }
+ /* #col3{
+   color: white;
+  padding: 100px;
+ } */
+ .footer{
+   padding: 60px;
+  color: white;
+ }
+
+ /* #flex-bb{
+   display: flex;
+   flex-wrap: nowrap;
+ } */
